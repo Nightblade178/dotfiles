@@ -11,6 +11,7 @@ ln -s $(realpath atuin/config.toml) ~/.config/atuin/config.toml
 ln -s $(realpath glow) ~/.config/glow
 =======
 
+mkdir ~/.config/fastfetch/
 rm ~/.config/fastfetch/config.jsonc
 ln -s $(realpath fastfetch/config.jsonc) ~/.config/fastfetch/config.jsonc
 >>>>>>> 426f78b (added fastfetch support)
