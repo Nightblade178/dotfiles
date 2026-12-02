@@ -22,22 +22,22 @@
         },
         {
             "type": "cpu",
-            "key": "│ ├󰻠 ",
+            "key": "│ ├󰻠  cpu",
             "keyColor": "green"
         },
         {
             "type": "gpu",
-            "key": "│ ├󰍹 ",
+            "key": "│ ├󰍹  gpu",
             "keyColor": "green"
         },
         {
             "type": "memory",
-            "key": "│ ├󰑭 ",
+            "key": "│ ├󰑭  ram",
             "keyColor": "green"
         },
         {
             "type": "disk",
-            "key": "└ └󰋊 ",
+            "key": "└ └󰋊  disk",
             "keyColor": "green"
         },
         {
@@ -56,22 +56,30 @@
         },
         {
             "type": "kernel",
-            "key": "│ ├󰌽 ",
+            "key": "│ ├󰌽  kernel",
             "keyColor": "yellow"
         },
         {
             "type": "bios",
-            "key": "│ ├󰖡 ",
+            "key": "│ ├󰖡  bios",
             "keyColor": "yellow"
         },
         {
             "type": "packages",
-            "key": "│ ├󰏗 ",
+            "key": "│ ├󰏗  packages",
             "keyColor": "yellow"
         },
+       // {
+       //     "type": "command",
+       //     "keyIcon": "󰊢",
+       //     "keyColor": "yellow",
+       //     "key": "│ |{icon}  git",
+       //     "text": "git version",
+       //     "format": "git {~12}"
+       // },
         {
             "type": "shell",
-            "key": "└ └󰞷 ",
+            "key": "└ └󰞷  shell",
             "keyColor": "yellow"
         },
         "break",
@@ -82,22 +90,22 @@
         },
         {
             "type": "lm",
-            "key": "│ ├󰍁 ",
+            "key": "│ ├󰍁  lm",
             "keyColor": "blue"
         },
         {
             "type": "wm",
-            "key": "│ ├󱂬 ",
+            "key": "│ ├󱂬  wm",
             "keyColor": "blue"
         },
         {
             "type": "wmtheme",
-            "key": "│ ├󰉦 ",
+            "key": "│ ├󰉦  wmtheme",
             "keyColor": "blue"
         },
         {
             "type": "terminal",
-            "key": "└ └󰆍 ",
+            "key": "└ └󰆍  terminal",
             "keyColor": "blue"
         },
         {
