@@ -168,8 +168,8 @@ numlock_toggle = true
 
 # Focus can follow the pointer across tiled, floating, and pinned windows.
 #
-# [input.focus]
-# follows_mouse = "sloppy" # "off", "sloppy", or "always"; always also refocuses after layout and workspace changes.
+[input.focus]
+follows_mouse = "sloppy" # "off", "sloppy", or "always"; always also refocuses after layout and workspace changes.
 # hover_raises = false # Hover focuses only; clicks and keybinds raise.
 # refocus_raises = false # Refocused windows (workspace/output switches, unfocusing layers, etc) only focus and do not raise the window.
 
@@ -238,6 +238,8 @@ numlock_toggle = true
 "Mod+Shift+Down" = "window-move-down"
 "Mod+Shift+Up" = "window-move-up"
 "Mod+Shift+Right" = "column-move-right"
+"Mod+F5" = { action = "spawn noctalia msg bar-toggle"}
+"Mod+Shift+F5" = { action = "spawn noctalia msg dock-toggle"}
 
 # Window state and layout
 "Mod+T" = { action = "window-toggle-floating", repeat = false }
@@ -294,6 +296,17 @@ numlock_toggle = true
 "Mod+Space" = "scratchpad-toggle"
 "Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
 "Mod+Tab" = "scratchpad-focus-next"
+
+# Clipboard
+"Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", allow_when_locked = false }
+
+# screenshot
+
+"Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region --quality 100 --annotate", allow_when_locked = false }
+
+# Wallpaper
+"Mod+Shift+W" = { action = "spawn noctalia msg panel-toggle wallpaper", allow_when_locked = false }
+"Mod+Shift+Ctrl+W" = { action = "spawn noctalia msg wallpaper-random", allow_when_locked = false }
 
 # ==============================================================================
 # Layout
