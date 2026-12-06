@@ -199,7 +199,8 @@ follows_mouse = "sloppy" # "off", "sloppy", or "always"; always also refocuses a
 "Mod+Return" = { action = "spawn ghostty", repeat = false }
 "Mod" = "spawn noctalia msg panel-toggle launcher"
 "Mod+S" = "spawn noctalia msg panel-toggle control-center"
-#"Mod+Comma" = "spawn noctalia msg settings-toggle"
+"Mod+slash" = "spawn noctalia msg settings-toggle"
+"Mod+Shift+slash" = "spawn umbriel msg cheatsheet-open"
 "Alt+Tab" = "spawn noctalia msg window-switcher hold"
 "Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse"
 "Mod+Shift+A" = "spawn noctalia msg screenshot-annotate"
@@ -238,7 +239,11 @@ follows_mouse = "sloppy" # "off", "sloppy", or "always"; always also refocuses a
 "Mod+Shift+Down" = "window-move-down"
 "Mod+Shift+Up" = "window-move-up"
 "Mod+Shift+Right" = "column-move-right"
+
+# bar-toggle
 "Mod+F5" = { action = "spawn noctalia msg bar-toggle"}
+
+# dock-toggle
 "Mod+Shift+F5" = { action = "spawn noctalia msg dock-toggle"}
 
 # Window state and layout
@@ -256,8 +261,8 @@ follows_mouse = "sloppy" # "off", "sloppy", or "always"; always also refocuses a
 "Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.02"
 "Mod+Comma" = "window-consume-left"
 "Mod+Period" = "window-consume-right"
-"Mod+Ctrl+Comma" = "window-consume-from-left"
-"Mod+Ctrl+Period" = "window-consume-from-right"
+"Mod+Shift+Comma" = "window-consume-from-left"
+"Mod+Shift+Period" = "window-consume-from-right"
 # Needs layout.mode = "dwindle".
 # "Mod+Alt+T" = "layout-toggle-split"
 "Mod+W" = { action = "column-toggle-tabbed", repeat = false }
@@ -300,6 +305,9 @@ follows_mouse = "sloppy" # "off", "sloppy", or "always"; always also refocuses a
 # Clipboard
 "Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", allow_when_locked = false }
 
+# Browser
+"Mod+B" = { action = "spawn firefox",}
+
 # screenshot
 
 "Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region --quality 100 --annotate", allow_when_locked = false }
@@ -307,6 +315,9 @@ follows_mouse = "sloppy" # "off", "sloppy", or "always"; always also refocuses a
 # Wallpaper
 "Mod+Shift+W" = { action = "spawn noctalia msg panel-toggle wallpaper", allow_when_locked = false }
 "Mod+Shift+Ctrl+W" = { action = "spawn noctalia msg wallpaper-random", allow_when_locked = false }
+
+# Power
+"Mod+Shift+B" = { action = "spawn noctalia msg power-cycle", allow_when_locked = true }
 
 # ==============================================================================
 # Layout
@@ -528,10 +539,17 @@ action = "overview-open"
 # match.namespace = "^vicinae$"
 # dim_behind = 0.5
 # Window rules accept dim_behind too: https://docs.noctalia.dev/umbriel/window-rules-appearance/#dim-behind
-#
+
 # Touchpad
 [input.touchpad]
 natural_scroll = true
+
+# Edge Scroll
+[input.drag_edge_scroll]
+enabled = true
+trigger_zone = 30
+delay_ms = 100
+max_speed = 1500.0
 
 # Mouse
 #[input.mouse]
